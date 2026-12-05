@@ -1,0 +1,64 @@
+# Family library
+
+A shared library that we all add to. It started with free spiritual books: Quaker, Buddhist, and Hindu.
+Every book here is public domain in the USA (free to share), mostly from [Project Gutenberg](https://www.gutenberg.org).
+
+This library is public: anyone can read it. Only family members can change it.
+
+Started in December 2026.
+
+## How to read a book
+
+- **On a phone:** open the `.epub` file in Google Play Books, Apple Books, or any e-book app.
+- **Online:** use the Gutenberg link next to each book.
+
+## How to add a book
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domain books, put the file in the right folder, and add a line to this list.
+
+## Books
+
+### Quaker (books/Quaker)
+
+- Practical Mysticism - Evelyn Underhill (1915) - [Gutenberg](https://www.gutenberg.org/ebooks/21774). Underhill was Anglican, but Friends read her a lot.
+- Journal of George Fox vol 1 - [Gutenberg](https://www.gutenberg.org/ebooks/75559)
+- Journal of George Fox vol 2 - [Gutenberg](https://www.gutenberg.org/ebooks/75590)
+- Journal of John Woolman - [Gutenberg](https://www.gutenberg.org/ebooks/37311)
+- No Cross No Crown - William Penn - [Gutenberg](https://www.gutenberg.org/ebooks/44895)
+- Apology for the True Christian Divinity - Robert Barclay - [Gutenberg](https://www.gutenberg.org/ebooks/56487)
+- Quaker Strongholds - Caroline Stephen - [Gutenberg](https://www.gutenberg.org/ebooks/61802)
+- An Interpretation of Friends Worship - Jean Toomer - [Gutenberg](https://www.gutenberg.org/ebooks/24576)
+- A Book of Quaker Saints - L V Hodgkin - [Gutenberg](https://www.gutenberg.org/ebooks/19605)
+- The Quakers Past and Present - Dorothy Richardson - [Gutenberg](https://www.gutenberg.org/ebooks/57726)
+- History of Thomas Ellwood - [Gutenberg](https://www.gutenberg.org/ebooks/6925)
+- Record of a Quaker Conscience - Cyrus Pringle - [Gutenberg](https://www.gutenberg.org/ebooks/16088)
+- Eli and Sibyl Jones - Rufus Jones - [Gutenberg](https://www.gutenberg.org/ebooks/42164)
+- Life and Labors of Elias Hicks - [Gutenberg](https://www.gutenberg.org/ebooks/50374)
+
+### Buddhist (books/Buddhist)
+
+- Dhammapada - Max Muller - [Gutenberg](https://www.gutenberg.org/ebooks/2017)
+- The Buddhas Path of Virtue - Dhammapada - [Gutenberg](https://www.gutenberg.org/ebooks/35185)
+- The Diamond Sutra - [Gutenberg](https://www.gutenberg.org/ebooks/64623)
+- The Gospel of Buddha - Paul Carus - [Gutenberg](https://www.gutenberg.org/ebooks/35895)
+- The Light of Asia - Edwin Arnold - [Gutenberg](https://www.gutenberg.org/ebooks/8920)
+- Essays in Zen Buddhism - D T Suzuki - [Gutenberg](https://www.gutenberg.org/ebooks/71157)
+- The Religion of the Samurai - Kaiten Nukariya - [Gutenberg](https://www.gutenberg.org/ebooks/5173)
+- The Life of Buddha and Its Lessons - Olcott - [Gutenberg](https://www.gutenberg.org/ebooks/18194)
+- The Essence of Buddhism - [Gutenberg](https://www.gutenberg.org/ebooks/18223)
+- Gleanings in Buddha-Fields - Lafcadio Hearn - [Gutenberg](https://www.gutenberg.org/ebooks/55681)
+- Siddhartha - Hermann Hesse - [Gutenberg](https://www.gutenberg.org/ebooks/2500)
+
+### Hindu (books/Hindu)
+
+- Bhagavad Gita - The Song Celestial - Edwin Arnold - [Gutenberg](https://www.gutenberg.org/ebooks/2388)
+- The Upanishads - [Gutenberg](https://www.gutenberg.org/ebooks/3283)
+- Yoga Sutras of Patanjali - [Gutenberg](https://www.gutenberg.org/ebooks/2526)
+- Autobiography of a Yogi - Yogananda - [Gutenberg](https://www.gutenberg.org/ebooks/7452)
+- Jnana Yoga Part II - Vivekananda - [Gutenberg](https://www.gutenberg.org/ebooks/72368)
+- The Ramayan of Valmiki - [Gutenberg](https://www.gutenberg.org/ebooks/24869)
+- The Great Indian Epics - [Gutenberg](https://www.gutenberg.org/ebooks/73417)
+- Vedanta Sutras with Sankara Commentary - [Gutenberg](https://www.gutenberg.org/ebooks/16295)
+
+20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
+20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).

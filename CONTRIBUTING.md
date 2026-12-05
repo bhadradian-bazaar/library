@@ -1,0 +1,41 @@
+# How to add to the library
+
+Anyone in the family can add books.
+
+## Keep it safe: this library is public
+
+Anyone on the internet can read everything here, forever, including old versions. So:
+
+1. **No personal info.** No email addresses, phone numbers, home addresses, family details, or names of
+   private folders. Not in files, and not in commit messages.
+2. **Keep your email private on GitHub.** Open https://github.com/settings/emails and turn on
+   "Keep my email addresses private". Commit with the noreply address that page shows.
+   You know it worked when the page shows an address ending in `@users.noreply.github.com`.
+3. **Only free books** (the rules below).
+4. **Claude:** the cooperation line in this repo has no email:
+   `YYYYMMDD Created in cooperation with Jeff, Claude Code <version>, and <model id> (pod <name>).`
+
+## Rules
+
+1. **Only free books.** Public domain or openly licensed. No paid or pirated books.
+   Good sources: Project Gutenberg (gutenberg.org), Standard Ebooks (standardebooks.org),
+   the Internet Archive (archive.org, public-domain items only).
+2. **Use the right folder:** books/Quaker, books/Buddhist, books/Hindu. Make a new folder for a new
+   topic (for example books/Christian-mystics, books/Taoist).
+3. **Name the file** "Title - Author.epub" (or .pdf).
+4. **Add a line** to the list in README.md, with a link to where it came from.
+
+## Getting a book from Project Gutenberg
+
+1. Search: https://www.gutenberg.org/ebooks/search/?query=WORDS
+2. Open the book. The number in the address is its ebook number (for example 21774).
+3. Check the page says "Public domain in the USA." under Copyright Status.
+4. Download the EPUB: https://www.gutenberg.org/ebooks/NUMBER.epub3.images
+
+## Asking Claude
+
+Tell Claude (any pod): "add <book> to the family library". Claude finds a free copy, asks before
+downloading, adds it here, and updates the list.
+
+20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
+20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).

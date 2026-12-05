@@ -1,0 +1,8 @@
+# Unix line endings (LF) in git and in every checkout. Books are binary files.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.epub binary
+*.pdf binary
+
+# 20261205 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
