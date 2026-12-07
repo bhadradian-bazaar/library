@@ -12,6 +12,8 @@ Started in December 2026.
 - **On a phone:** open the `.epub` file in Google Play Books, Apple Books, or any e-book app.
 - **Plain text:** every book also has a `.txt` file, the clean text checked by Project Gutenberg's
   volunteers. It opens anywhere, and it is easy to search and quote.
+- **PDF:** every book also has a `.pdf`, for printing or reading on a computer. Most are made from the ebook;
+  Practical Mysticism's is a scan of the printed book.
 - **Online:** use the Gutenberg link next to each book.
 
 ## Credits

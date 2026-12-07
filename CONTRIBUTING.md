@@ -22,7 +22,8 @@ Anyone on the internet can read everything here, forever, including old versions
    the Internet Archive (archive.org, public-domain items only).
 2. **Use the right folder:** books/Quaker, books/Buddhist, books/Hindu. Make a new folder for a new
    topic (for example books/Christian-mystics, books/Taoist).
-3. **Name the file** "Title - Author.epub" (or .pdf). Add the plain text too, with the same name: "Title - Author.txt".
+3. **Every book in three file types**, all with the same name: the ebook "Title - Author.epub", the plain text
+   "Title - Author.txt", and a PDF "Title - Author.pdf" (a free scan if there is one, or made from the ebook).
 4. **Add a line** to the list in README.md, with a link to where it came from.
 
 ## Getting a book from Project Gutenberg
@@ -42,3 +43,4 @@ downloading, adds it here, and updates the list.
 20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
 20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
 20261206 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
+20261207 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
