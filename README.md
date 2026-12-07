@@ -23,6 +23,10 @@ Literary Archive Foundation. If you can, [support them](https://www.gutenberg.or
 
 The Practical Mysticism `.pdf` is a scan from the [Internet Archive](https://archive.org).
 
+Some Considerations on the Keeping of Negroes comes from [Wikisource](https://en.wikisource.org), transcribed and
+proofread by its volunteers (their names are at the end of the files). The text is public domain; Wikisource's
+export is shared under CC BY-SA 4.0.
+
 ## How to add a book
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domain books, put the file in the right folder, and add a line to this list.
@@ -34,7 +38,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 - Practical Mysticism - Evelyn Underhill (1915) - [Gutenberg](https://www.gutenberg.org/ebooks/21774). Underhill was Anglican, but Friends read her a lot. Also here as a scanned copy (`.pdf`, from the Internet Archive).
 - Journal of George Fox vol 1 - [Gutenberg](https://www.gutenberg.org/ebooks/75559)
 - Journal of George Fox vol 2 - [Gutenberg](https://www.gutenberg.org/ebooks/75590)
-- Journal of John Woolman - [Gutenberg](https://www.gutenberg.org/ebooks/37311)
+- Journal of John Woolman - [Gutenberg](https://www.gutenberg.org/ebooks/37311). Published in 1774, after his death; one of the great works of American Quakerism.
+- Some Considerations on the Keeping of Negroes - John Woolman (Part 1, 1754; Part 2, 1762) - [Wikisource](https://en.wikisource.org/wiki/Considerations_on_Keeping_Negroes). Woolman (1720-1772) wrote it a few years before Benjamin Lay (1682-1759) died; both were early Quaker voices against slavery.
 - No Cross No Crown - William Penn - [Gutenberg](https://www.gutenberg.org/ebooks/44895)
 - Apology for the True Christian Divinity - Robert Barclay - [Gutenberg](https://www.gutenberg.org/ebooks/56487)
 - Quaker Strongholds - Caroline Stephen - [Gutenberg](https://www.gutenberg.org/ebooks/61802)
@@ -74,3 +79,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
 20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
 20261206 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
+20261207 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
