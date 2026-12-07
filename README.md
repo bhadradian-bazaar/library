@@ -23,8 +23,8 @@ Literary Archive Foundation. If you can, [support them](https://www.gutenberg.or
 
 The Practical Mysticism `.pdf` is a scan from the [Internet Archive](https://archive.org).
 
-Some Considerations on the Keeping of Negroes comes from [Wikisource](https://en.wikisource.org), transcribed and
-proofread by its volunteers (their names are at the end of the files). The text is public domain; Wikisource's
+Some Considerations on the Keeping of Negroes (Woolman) and All Slave-Keepers (Lay) come from
+[Wikisource](https://en.wikisource.org), transcribed and proofread by its volunteers (their names are at the end of the files). The text is public domain; Wikisource's
 export is shared under CC BY-SA 4.0.
 
 ## How to add a book
@@ -40,6 +40,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 - Journal of George Fox vol 2 - [Gutenberg](https://www.gutenberg.org/ebooks/75590)
 - Journal of John Woolman - [Gutenberg](https://www.gutenberg.org/ebooks/37311). Published in 1774, after his death; one of the great works of American Quakerism.
 - Some Considerations on the Keeping of Negroes - John Woolman (Part 1, 1754; Part 2, 1762) - [Wikisource](https://en.wikisource.org/wiki/Considerations_on_Keeping_Negroes). Woolman (1720-1772) wrote it a few years before Benjamin Lay (1682-1759) died; both were early Quaker voices against slavery.
+- All Slave-Keepers That Keep the Innocent in Bondage, Apostates - Benjamin Lay (1737) - [Wikisource](https://en.wikisource.org/wiki/All_Slave-keepers_that_keep_the_Innocent_in_Bondage,_Apostates). Lay (1682-1759) was an early Quaker who spoke out against slavery, years before most Friends did.
 - No Cross No Crown - William Penn - [Gutenberg](https://www.gutenberg.org/ebooks/44895)
 - Apology for the True Christian Divinity - Robert Barclay - [Gutenberg](https://www.gutenberg.org/ebooks/56487)
 - Quaker Strongholds - Caroline Stephen - [Gutenberg](https://www.gutenberg.org/ebooks/61802)
