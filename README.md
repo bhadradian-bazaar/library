@@ -14,6 +14,15 @@ Started in December 2026.
   volunteers. It opens anywhere, and it is easy to search and quote.
 - **Online:** use the Gutenberg link next to each book.
 
+## Credits
+
+The books and their plain text come from [Project Gutenberg](https://www.gutenberg.org), made free by its
+volunteers. Each file keeps Project Gutenberg's notice at the top and its full license at the end, word for
+word, as Project Gutenberg asks. Project Gutenberg is a registered trademark of the Project Gutenberg
+Literary Archive Foundation. If you can, [support them](https://www.gutenberg.org/donate/).
+
+The Practical Mysticism `.pdf` is a scan from the [Internet Archive](https://archive.org).
+
 ## How to add a book
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domain books, put the file in the right folder, and add a line to this list.
