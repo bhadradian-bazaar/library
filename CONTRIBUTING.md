@@ -22,7 +22,7 @@ Anyone on the internet can read everything here, forever, including old versions
    the Internet Archive (archive.org, public-domain items only).
 2. **Use the right folder:** books/Quaker, books/Buddhist, books/Hindu. Make a new folder for a new
    topic (for example books/Christian-mystics, books/Taoist).
-3. **Name the file** "Title - Author.epub" (or .pdf).
+3. **Name the file** "Title - Author.epub" (or .pdf). Add the plain text too, with the same name: "Title - Author.txt".
 4. **Add a line** to the list in README.md, with a link to where it came from.
 
 ## Getting a book from Project Gutenberg
@@ -31,6 +31,8 @@ Anyone on the internet can read everything here, forever, including old versions
 2. Open the book. The number in the address is its ebook number (for example 21774).
 3. Check the page says "Public domain in the USA." under Copyright Status.
 4. Download the EPUB: https://www.gutenberg.org/ebooks/NUMBER.epub3.images
+5. Download the plain text: https://www.gutenberg.org/cache/epub/NUMBER/pgNUMBER.txt
+   Keep it whole (with Gutenberg's notes at the top and bottom). Save it with Unix line endings.
 
 ## Asking Claude
 
@@ -39,3 +41,4 @@ downloading, adds it here, and updates the list.
 
 20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
 20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
+20261206 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).

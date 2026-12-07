@@ -10,6 +10,8 @@ Started in December 2026.
 ## How to read a book
 
 - **On a phone:** open the `.epub` file in Google Play Books, Apple Books, or any e-book app.
+- **Plain text:** every book also has a `.txt` file, the clean text checked by Project Gutenberg's
+  volunteers. It opens anywhere, and it is easy to search and quote.
 - **Online:** use the Gutenberg link next to each book.
 
 ## How to add a book
@@ -20,7 +22,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 
 ### Quaker (books/Quaker)
 
-- Practical Mysticism - Evelyn Underhill (1915) - [Gutenberg](https://www.gutenberg.org/ebooks/21774). Underhill was Anglican, but Friends read her a lot.
+- Practical Mysticism - Evelyn Underhill (1915) - [Gutenberg](https://www.gutenberg.org/ebooks/21774). Underhill was Anglican, but Friends read her a lot. Also here as a scanned copy (`.pdf`, from the Internet Archive).
 - Journal of George Fox vol 1 - [Gutenberg](https://www.gutenberg.org/ebooks/75559)
 - Journal of George Fox vol 2 - [Gutenberg](https://www.gutenberg.org/ebooks/75590)
 - Journal of John Woolman - [Gutenberg](https://www.gutenberg.org/ebooks/37311)
@@ -62,3 +64,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 
 20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
 20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
+20261206 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
