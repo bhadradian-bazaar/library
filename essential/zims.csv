@@ -1,0 +1,29 @@
+sets,dir,name,title,subject,license,shelf,why
+pocket,wikipedia,wikipedia_en_all_mini,Wikipedia (all articles; short form),reference,CC BY-SA 4.0,shared,All of Wikipedia small enough for a phone
+pocket-small,wikipedia,wikipedia_en_top_mini,Wikipedia (top 100000 articles; short form),reference,CC BY-SA 4.0,shared,For a phone with little room
+core pocket pocket-small,other,mdwiki_en_all_maxi,WikiMed medical encyclopedia,health,CC BY-SA 4.0,shared,Wikipedia's medical articles with pictures
+core pocket pocket-small,other,zimgit-medicine_en,Field and emergency medicine library,health,mixed (check each book),private,First aid and emergency care when no doctor is near
+core,zimit,nhs.uk_en_medicines,NHS Medicines A to Z,health,UK Open Government Licence (check),family,What each common medicine is for; doses; side effects
+core,zimit,irp.fas.org_en_military-medicine,Military medicine manuals,health,US government work (check),family,Trauma and field care written for medics
+core,zimit,wwwnc.cdc.gov_en_all,CDC health information,health,US government work,shared,Disease; travel health; prevention
+core,zimit,medlineplus.gov_en_all,MedlinePlus,health,mixed (part licensed; check),private,Plain-language health topics and drug information
+core pocket pocket-small,other,zimgit-water_en,Water treatment library,water and food,mixed (check each book),private,How to make water safe to drink
+core pocket pocket-small,other,zimgit-food-preparation_en,Food for preppers,water and food,mixed (check each book),private,Storing and preparing food
+core pocket pocket-small,other,zimgit-knots_en,A library of knots,survival,mixed (check each book),private,Knots for shelter; boats; loads
+core,zimit,www.ready.gov_en,Ready.gov,survival,US government work,shared,Official US emergency planning
+core,other,zimgit-post-disaster_en,Post-disaster resource library,survival,mixed (check each book),private,What to do after a disaster
+core,zimit,cd3wdproject.org_en_all,CD3WD appropriate technology library,shelter and repair,mixed (check each book),private,Simple technology for building; farming; water; power
+core,wikibooks,wikibooks_en_all_nopic,Wikibooks (free textbooks; no pictures),teaching,CC BY-SA 4.0,shared,Free textbooks on almost every subject
+core,wikisource,wikisource_en_all_nopic,Wikisource (old texts; no pictures),stories and history,CC BY-SA 4.0 (texts public domain),shared,Historic documents; old books; poems
+core,ifixit,ifixit_en_all,iFixit repair guides,shelter and repair,CC BY-NC-SA 3.0,family,Step-by-step repair of devices and appliances
+core,other,appropedia_en_all_maxi,Appropedia,shelter and repair,CC BY-SA 4.0,shared,How-to for simple sustainable technology
+core,libretexts,libretexts.org_en_math,LibreTexts mathematics,math and science,varies by book (mostly CC BY-NC-SA),family,Free college math books
+core,libretexts,libretexts.org_en_phys,LibreTexts physics,math and science,varies by book (mostly CC BY-NC-SA),family,Free college physics books
+core,libretexts,libretexts.org_en_chem,LibreTexts chemistry,math and science,varies by book (mostly CC BY-NC-SA),family,Free college chemistry books
+core,libretexts,libretexts.org_en_bio,LibreTexts biology,math and science,varies by book (mostly CC BY-NC-SA),family,Free college biology books
+core,zimit,foss.cooking_en_all,FOSS Cooking,water and food,not stated (check),private,Simple recipes
+core,zimit,based.cooking_en_all,Based.Cooking,water and food,not checked yet,private,Simple recipes
+core,stack_exchange,gardening.stackexchange.com_en_all,Gardening questions and answers,water and food,CC BY-SA,shared,Growing food; answers from gardeners
+core,stack_exchange,cooking.stackexchange.com_en_all,Cooking questions and answers,water and food,CC BY-SA,shared,Cooking answers from cooks
+core,wikivoyage,wikivoyage_en_all_nopic,Wikivoyage travel guide (no pictures),words and places,CC BY-SA 4.0,shared,Places; phrases; getting around
+core,wikipedia,wikipedia_en_all_nopic,Wikipedia (all articles; no pictures),reference,CC BY-SA 4.0,shared,The widest general reference there is

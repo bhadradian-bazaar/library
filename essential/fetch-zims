@@ -1,0 +1,102 @@
+#!/usr/bin/env bash
+# fetch-zims - download the essential library's Kiwix files (ZIM) and check each one
+#
+# Usage: fetch-zims list [SET]        what would be downloaded: newest version of each file, and its size
+#        fetch-zims get DIR [SET]     download into DIR (resumes), check each file's fingerprint
+#        fetch-zims check DIR         check the files in DIR again, with no internet (CHECKED.txt)
+#
+# SET: core (the default), pocket, pocket-small, or all. The list is zims.csv, next to this script.
+# Files come from download.kiwix.org. aria2c is used when it is there (faster, uses mirrors; Kiwix's Windows
+# app includes it - point ARIA2C at it); otherwise curl. Each file is checked against Kiwix's sha256 before it
+# counts, and written to DIR/CHECKED.txt (the format sha256sum -c reads).
+# Exit codes: 0 all good, 1 usage, 2 a download or check failed.
+
+set -u
+HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+LIST="${ZIMS_CSV:-$HERE/zims.csv}"     # ZIMS_CSV: another list (for tests)
+BASE="https://download.kiwix.org/zim"
+CACHE=$(mktemp -d)
+trap 'rm -rf "$CACHE"' EXIT
+
+usage() { sed -n '2,13p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; exit 1; }
+
+# rows SET -> "dir name" for each line of zims.csv in that set
+rows() {
+  tail -n +2 "$LIST" | awk -F, -v want="$1" '{ n = split($1, s, " "); for (i = 1; i <= n; i++) if (s[i] == want || want == "all") { print $2, $3; break } }'
+}
+
+# listing DIR -> the cached HTML of download.kiwix.org/zim/DIR/
+listing() {
+  local f="$CACHE/$1.html"
+  [ -s "$f" ] || curl -sL --max-time 120 "$BASE/$1/" -o "$f"
+  echo "$f"
+}
+
+# newest DIR NAME -> the newest NAME_YYYY-MM.zim in DIR
+newest() {
+  grep -oE "href=\"$2_[0-9]{4}-[0-9]{2}\.zim\"" "$(listing "$1")" | sed 's/^href="//; s/"$//' | sort | tail -1
+}
+
+# size DIR FILE -> the size the listing shows (like 2.1G)
+size() {
+  grep -E ">$2<" "$(listing "$1")" | sed 's/<[^>]*>//g' | awk '{ print $NF }' | head -1
+}
+
+native() { if command -v cygpath >/dev/null 2>&1; then cygpath -w "$1"; else echo "$1"; fi; }
+
+cmd_list() {
+  local set=${1:-core} d n f total=0 count=0 bytes
+  printf '%-48s %8s\n' "FILE" "SIZE"
+  while read -r d n; do
+    f=$(newest "$d" "$n")
+    if [ -z "$f" ]; then printf '%-48s %8s\n' "$n" "MISSING"; continue; fi
+    printf '%-48s %8s\n' "$f" "$(size "$d" "$f")"
+    count=$((count + 1))
+  done < <(rows "$set")
+  echo "$count files in set '$set'"
+}
+
+cmd_get() {
+  local dir=${1:-} set=${2:-core} d n f want have failed=0 aria
+  [ -n "$dir" ] || usage
+  mkdir -p "$dir" || exit 2
+  touch "$dir/CHECKED.txt"
+  aria=${ARIA2C:-$(command -v aria2c 2>/dev/null || true)}
+  while read -r d n; do
+    f=$(newest "$d" "$n")
+    if [ -z "$f" ]; then echo "MISSING on the site: $n"; failed=1; continue; fi
+    if grep -q "  $f\$" "$dir/CHECKED.txt"; then echo "have:  $f"; continue; fi
+    echo "get:   $f ($(size "$d" "$f"))  $(date '+%H:%M')"
+    if [ -n "$aria" ]; then
+      "$aria" --dir="$(native "$dir")" --continue=true --max-connection-per-server=4 --split=4 \
+        --follow-metalink=mem --metalink-preferred-protocol=https --console-log-level=warn \
+        --summary-interval=0 --download-result=hide "$BASE/$d/$f.meta4" || { echo "FAILED download: $f"; failed=1; continue; }
+    else
+      curl -L --fail --retry 5 -C - -o "$dir/$f" "$BASE/$d/$f" || { echo "FAILED download: $f"; failed=1; continue; }
+    fi
+    want=$(curl -sL --max-time 60 "$BASE/$d/$f.sha256" | awk '{ print $1 }')
+    have=$(sha256sum "$dir/$f" | awk '{ print $1 }')
+    if [ -n "$want" ] && [ "$want" = "$have" ]; then
+      echo "$have  $f" >> "$dir/CHECKED.txt"
+      echo "ok:    $f  $(date '+%H:%M')"
+    else
+      echo "BAD fingerprint: $f (want ${want:-none}, have $have)"; failed=1
+    fi
+  done < <(rows "$set")
+  [ "$failed" = 0 ] && echo "All done: set '$set' is in $dir" || { echo "Some files failed; run the same command again to retry."; exit 2; }
+}
+
+cmd_check() {
+  local dir=${1:-}
+  [ -n "$dir" ] && [ -s "$dir/CHECKED.txt" ] || { echo "No CHECKED.txt in ${dir:-?}"; exit 2; }
+  (cd "$dir" && sha256sum -c CHECKED.txt) || exit 2
+}
+
+case "${1:-}" in
+  list)  shift; cmd_list "$@" ;;
+  get)   shift; cmd_get "$@" ;;
+  check) shift; cmd_check "$@" ;;
+  *)     usage ;;
+esac
+
+# 20261210 Created in cooperation with Jeff, Claude Code 2.1.341, and claude-opus-5-5 (pod home2).

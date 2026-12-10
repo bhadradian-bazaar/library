@@ -16,6 +16,12 @@ Started in December 2026.
   Practical Mysticism's is a scan of the printed book.
 - **Online:** use the Gutenberg link next to each book.
 
+## The essential library (offline)
+
+A much bigger library for when there is no internet: all of Wikipedia, medical books, survival and repair guides,
+and free textbooks, read with the free Kiwix app. The list and a download script are in
+[essential/](essential/README.md); the files themselves are too big for GitHub and live on our own computers.
+
 ## Credits
 
 The books and their plain text come from [Project Gutenberg](https://www.gutenberg.org), made free by its
@@ -83,3 +89,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
 20261206 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
 20261207 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
+20261210 Updated in cooperation with Jeff, Claude Code 2.1.341, and claude-opus-5-5 (pod home2).
