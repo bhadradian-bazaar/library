@@ -70,7 +70,7 @@ cmd_get() {
     if [ -n "$aria" ]; then
       "$aria" --dir="$(native "$dir")" --continue=true --max-connection-per-server=4 --split=4 \
         --follow-metalink=mem --metalink-preferred-protocol=https --console-log-level=warn \
-        --summary-interval=0 --download-result=hide "$BASE/$d/$f.meta4" || { echo "FAILED download: $f"; failed=1; continue; }
+        --summary-interval=0 --show-console-readout=false --download-result=hide "$BASE/$d/$f.meta4" || { echo "FAILED download: $f"; failed=1; continue; }
     else
       curl -L --fail --retry 5 -C - -o "$dir/$f" "$BASE/$d/$f" || { echo "FAILED download: $f"; failed=1; continue; }
     fi
