@@ -3,6 +3,10 @@
 A shared library that we all add to. It started with free spiritual books: Quaker, Buddhist, and Hindu.
 Every book here is public domain in the USA (free to share), mostly from [Project Gutenberg](https://www.gutenberg.org).
 
+Every book we read or quote for our own work goes in here too, so anyone can read it. Information is not
+property. Since December 10, 2026 that includes the books behind our comparative study of the world's
+traditions: Jewish, Christian, Muslim, Taoist, Confucian, Sikh, Zoroastrian, and Gnostic.
+
 This library is public: anyone can read it. Only family members can change it.
 
 Started in December 2026.
@@ -14,7 +18,10 @@ Started in December 2026.
   volunteers. It opens anywhere, and it is easy to search and quote.
 - **PDF:** every book also has a `.pdf`, for printing or reading on a computer. Most are made from the ebook;
   Practical Mysticism's is a scan of the printed book.
-- **Online:** use the Gutenberg link next to each book.
+- **Scanned books** (the Sikh, Zoroastrian, and Gnostic books): the `.pdf` is the scan of the printed book.
+  Their `.txt` was read from the scan by a machine (OCR) and is not proofread, so it has mistakes; their `.epub`
+  is made from that text. For exact words, check the scan.
+- **Online:** use the link next to each book.
 
 ## Credits
 
@@ -27,7 +34,11 @@ The Practical Mysticism `.pdf` is a scan from the [Internet Archive](https://arc
 
 Some Considerations on the Keeping of Negroes (Woolman) and All Slave-Keepers (Lay) come from
 [Wikisource](https://en.wikisource.org), transcribed and proofread by its volunteers (their names are at the end of the files). The text is public domain; Wikisource's
-export is shared under CC BY-SA 4.0.
+export is shared under CC BY-SA 4.0. So do the Enchiridion, Against
+Heresies, the Council of Trent, the two Catholic Encyclopedia articles, and the Works of Mencius.
+
+The Sikh, Zoroastrian, and Gnostic books, and Augustine's Anti-Pelagian Writings, are scans from the [Internet Archive](https://archive.org), of
+books printed between 1871 and 1909. If you can, [support them](https://archive.org/donate).
 
 ## How to add a book
 
@@ -79,7 +90,52 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 - The Great Indian Epics - [Gutenberg](https://www.gutenberg.org/ebooks/73417)
 - Vedanta Sutras with Sankara Commentary - [Gutenberg](https://www.gutenberg.org/ebooks/16295)
 
+### Sikh (books/Sikh)
+
+- The Sikh Religion, its Gurus, Sacred Writings and Authors, vols 1 to 6 - Max Arthur Macauliffe (1909) - scans from the Internet Archive: [vol 1](https://archive.org/details/thesikhreligion01macauoft), [vol 2](https://archive.org/details/thesikhreligioni02macauoft), [vol 3](https://archive.org/details/in.ernet.dli.2015.214766), [vol 4](https://archive.org/details/thesikhreligio400macauoft), [vol 5](https://archive.org/details/thesikhreligioni05macauoft), [vol 6](https://archive.org/details/thesikhreligioni06macauoft). English translations from the Guru Granth Sahib, with the lives of the Gurus and the verses of Sheikh Farid and Kabir. Part of it is also typed in at [Wikisource](https://en.wikisource.org/wiki/The_Sikh_Religion).
+
+### Jewish (books/Jewish)
+
+- Pirke Avot, The Sayings of the Jewish Fathers - tr. Joseph Gorfinkle - [Gutenberg](https://www.gutenberg.org/ebooks/8547). The sayings of the early rabbis.
+
+### Christian (books/Christian)
+
+- The Bible, King James Version - [Gutenberg](https://www.gutenberg.org/ebooks/10)
+- The City of God, vol 1 and vol 2 - Augustine, tr. Marcus Dods - [Gutenberg vol 1](https://www.gutenberg.org/ebooks/45304), [vol 2](https://www.gutenberg.org/ebooks/45305). Written about 413 to 426. Book XIII holds his teaching of original sin.
+- The Confessions - Augustine, tr. E. B. Pusey - [Gutenberg](https://www.gutenberg.org/ebooks/3296). His own life, about 400, including his nine years as a Manichaean.
+- The Enchiridion - Augustine (Nicene and Post-Nicene Fathers) - [Wikisource](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_I/Volume_III/Doctrinal_Treatises_of_St._Augustin/The_Enchiridion). A short handbook of his faith.
+- Anti-Pelagian Writings - Augustine (Nicene and Post-Nicene Fathers, first series, vol 5, 1887) - [Internet Archive](https://archive.org/details/selectlibraryofn05auguuoft). Includes Against Two Letters of the Pelagians, his answer to Julian of Eclanum, about 420 (also typed in at [Wikisource](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_I/Volume_V/Against_Two_Letters_of_the_Pelagians)). Machine-read text; the PDF here is made from that text, because the scan is 72 MB.
+- Against Heresies - Irenaeus (Ante-Nicene Fathers, vol 1) - [Wikisource](https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I/IRENAEUS). About 180. The main early account of the Gnostic teachers, written by an opponent.
+- Canons and Decrees of the Council of Trent - tr. J. Buckley (1851) - [Wikisource](https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent). Includes the 1546 decree on original sin.
+- Original Sin, and Limbo - two articles from the Catholic Encyclopedia (1913) - [Wikisource](https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Original_Sin), [Wikisource](https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Limbo)
+- Institutes of the Christian Religion, vol 1 and vol 2 - John Calvin, tr. John Allen - [Gutenberg vol 1](https://www.gutenberg.org/ebooks/45001), [vol 2](https://www.gutenberg.org/ebooks/64392)
+- Linked here, not copied: The Hope of Salvation for Infants Who Die Without Being Baptised - International Theological Commission (2007) - [vatican.va](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20070419_un-baptised-infants_en.html). It is not public domain, so it is not in the library.
+
+### Muslim (books/Muslim)
+
+- The Koran - tr. J. M. Rodwell - [Gutenberg](https://www.gutenberg.org/ebooks/2800). Rodwell put the suras in the order he thought they were given, so his sura numbers differ from most copies.
+
+### Taoist (books/Taoist)
+
+- Tao Te Ching (The Tao Teh King) - Laozi, tr. James Legge - [Gutenberg](https://www.gutenberg.org/ebooks/216)
+
+### Confucian (books/Confucian)
+
+- The Analects of Confucius - tr. James Legge - [Gutenberg](https://www.gutenberg.org/ebooks/3330)
+- The Works of Mencius - tr. James Legge (The Chinese Classics, vol 2) - [Wikisource](https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius)
+
+### Zoroastrian (books/Zoroastrian)
+
+- The Zend-Avesta part 1, the Vendidad - tr. James Darmesteter (Sacred Books of the East 4, 1880) - [Internet Archive](https://archive.org/details/wg904)
+- The Zend-Avesta part 3, the Yasna and the Gathas - tr. L. H. Mills (Sacred Books of the East 31, 1887) - [Internet Archive](https://archive.org/details/wg931). The Gathas are Zarathustra's own hymns.
+- Pahlavi Texts part 1, the Bundahishn - tr. E. W. West (Sacred Books of the East 5, 1880) - [Internet Archive](https://archive.org/details/pahlavitexts01west). The creation story, with the first man and woman.
+
+### Gnostic (books/Gnostic)
+
+- Apocryphal Acts of the Apostles, vol 2 - tr. William Wright (1871) - [Internet Archive](https://archive.org/details/apocryphalactsa02wriggoog). The English volume. Its Acts of Thomas holds the Hymn of the Pearl, a Gnostic poem about the soul.
+
 20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
 20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
 20261206 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
 20261207 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
+20261210 Updated in cooperation with Jeff, Claude Code 2.1.341, and claude-opus-5-5 (pod home2). Every book used in our comparative study; information is not property.
