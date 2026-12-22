@@ -118,6 +118,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 ### Taoist (books/Taoist)
 
 - Tao Te Ching (The Tao Teh King) - Laozi, tr. James Legge - [Gutenberg](https://www.gutenberg.org/ebooks/216)
+- Chuang Tzu: Mystic, Moralist, and Social Reformer - Zhuangzi, tr. Herbert A. Giles (1889) - [Gutenberg](https://www.gutenberg.org/ebooks/59709). The other great Taoist book. The old gardener who will not use a labor-saving machine, for fear of a "machine-heart", is in chapter 12; the useless trees that live long because no one wants them are in chapters 1 and 4.
 
 ### Confucian (books/Confucian)
 
@@ -134,8 +135,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 
 - Apocryphal Acts of the Apostles, vol 2 - tr. William Wright (1871) - [Internet Archive](https://archive.org/details/apocryphalactsa02wriggoog). The English volume. Its Acts of Thomas holds the Hymn of the Pearl, a Gnostic poem about the soul.
 
+### Greek philosophy (books/Greek)
+
+- Politics: A Treatise on Government - Aristotle, tr. William Ellis (1776; the 1912 Everyman edition) - [Gutenberg](https://www.gutenberg.org/ebooks/6762). How people live together in a city. Book 1, chapter 4 imagines a shuttle that weaves by itself, and asks what that would do to who works for whom.
+
 20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
 20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
 20261206 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
 20261207 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
 20261210 Updated in cooperation with Jeff, Claude Code 2.1.341, and claude-opus-5-5 (pod home2). Every book used in our comparative study; information is not property.
+20261222 Updated in cooperation with Jeff, Claude Code 2.1.353, and claude-opus-5-5 (pod home2). The Zhuangzi and Aristotle's Politics; a Greek philosophy shelf.
