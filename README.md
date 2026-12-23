@@ -35,7 +35,9 @@ The Practical Mysticism `.pdf` is a scan from the [Internet Archive](https://arc
 Some Considerations on the Keeping of Negroes (Woolman) and All Slave-Keepers (Lay) come from
 [Wikisource](https://en.wikisource.org), transcribed and proofread by its volunteers (their names are at the end of the files). The text is public domain; Wikisource's
 export is shared under CC BY-SA 4.0. So do the Enchiridion, Against
-Heresies, the Council of Trent, the two Catholic Encyclopedia articles, and the Works of Mencius.
+Heresies, the Council of Trent, the two Catholic Encyclopedia articles, and the Works of Mencius. Seneca's Moral Letters to
+Lucilius was put together here from Wikisource's pages of all 124 letters (its export tool was not open to us); the list of
+those pages and their revisions is at the end of the files, and each page's history on Wikisource names its volunteers.
 
 The Sikh, Zoroastrian, and Gnostic books, and Augustine's Anti-Pelagian Writings, are scans from the [Internet Archive](https://archive.org), of
 books printed between 1871 and 1909. If you can, [support them](https://archive.org/donate).
@@ -139,9 +141,19 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 
 - Politics: A Treatise on Government - Aristotle, tr. William Ellis (1776; the 1912 Everyman edition) - [Gutenberg](https://www.gutenberg.org/ebooks/6762). How people live together in a city. Book 1, chapter 4 imagines a shuttle that weaves by itself, and asks what that would do to who works for whom.
 
+### Stoic philosophy (books/Stoic)
+
+- Meditations - Marcus Aurelius, tr. George Long (1862, as "Thoughts of Marcus Aurelius Antoninus") - [Gutenberg](https://www.gutenberg.org/ebooks/15877). A Roman emperor's notes to himself: do your duty, keep calm, accept what you cannot change.
+- A Selection from the Discourses with the Encheiridion - Epictetus, tr. George Long (1877) - [Gutenberg](https://www.gutenberg.org/ebooks/10661). A freed slave's teaching, written down by his student: some things are up to us and some are not. The Encheiridion is the short handbook.
+- The Golden Sayings, with the Hymn of Cleanthes - Epictetus, tr. Hastings Crossley (1903) - [Gutenberg](https://www.gutenberg.org/ebooks/871). Epictetus's sayings in short pieces, and the Hymn to Zeus by Cleanthes, the second head of the Stoic school.
+- Moral Letters to Lucilius - Seneca, tr. Richard Mott Gummere (Loeb, 1917-1925) - [Wikisource](https://en.wikisource.org/wiki/Moral_letters_to_Lucilius). All 124 letters to a friend, on time, friendship, fear, grief, and living well.
+- Minor Dialogues, with On Clemency - Seneca, tr. Aubrey Stewart (1889) - [Gutenberg](https://www.gutenberg.org/ebooks/64576). Short works: On Anger, On a Happy Life, On Peace of Mind, On the Shortness of Life, and letters of comfort.
+- On Benefits - Seneca, tr. Aubrey Stewart (1887) - [Gutenberg](https://www.gutenberg.org/ebooks/3794). How to give and receive kindness well, and how to be grateful.
+
 20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
 20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
 20261206 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
 20261207 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
 20261210 Updated in cooperation with Jeff, Claude Code 2.1.341, and claude-opus-5-5 (pod home2). Every book used in our comparative study; information is not property.
 20261222 Updated in cooperation with Jeff, Claude Code 2.1.353, and claude-opus-5-5 (pod home2). The Zhuangzi and Aristotle's Politics; a Greek philosophy shelf.
+20261222 Updated in cooperation with Jeff, Claude Code 2.1.353, and claude-opus-5-5 (pod home2). A Stoic shelf.
