@@ -5,7 +5,9 @@ Every book here is public domain in the USA (free to share), mostly from [Projec
 
 Every book we read or quote for our own work goes in here too, so anyone can read it. Information is not
 property. Since December 10, 2026 that includes the books behind our comparative study of the world's
-traditions: Jewish, Christian, Muslim, Taoist, Confucian, Sikh, Zoroastrian, and Gnostic.
+traditions: Jewish, Christian, Muslim, Taoist, Confucian, Sikh, Zoroastrian, and Gnostic. Since December 23,
+2026, also the Eastern Orthodox view of Adam's sin, and Native people's own words from the Dakota, Northern Paiute,
+and Nez Perce nations, each on its own shelf: these are not one tradition, and each nation keeps its own ways.
 
 This library is public: anyone can read it. Only family members can change it.
 
@@ -18,9 +20,10 @@ Started in December 2026.
   volunteers. It opens anywhere, and it is easy to search and quote.
 - **PDF:** every book also has a `.pdf`, for printing or reading on a computer. Most are made from the ebook;
   Practical Mysticism's is a scan of the printed book.
-- **Scanned books** (the Sikh, Zoroastrian, and Gnostic books): the `.pdf` is the scan of the printed book.
-  Their `.txt` was read from the scan by a machine (OCR) and is not proofread, so it has mistakes; their `.epub`
-  is made from that text. For exact words, check the scan.
+- **Scanned books** (the Sikh, Zoroastrian, and Gnostic books, the Synod of Jerusalem, and Chief Joseph's article): the
+  `.pdf` is the scan of the printed book. Their `.txt` was read from the scan by a machine (OCR) and is not proofread, so
+  it has mistakes; their `.epub` is made from that text. For exact words, check the scan. Chief Joseph's article has no
+  `.epub`: its `.pdf` is the whole magazine issue it was printed in, and its `.txt` is the article alone.
 - **Online:** use the link next to each book.
 
 ## Credits
@@ -35,12 +38,14 @@ The Practical Mysticism `.pdf` is a scan from the [Internet Archive](https://arc
 Some Considerations on the Keeping of Negroes (Woolman) and All Slave-Keepers (Lay) come from
 [Wikisource](https://en.wikisource.org), transcribed and proofread by its volunteers (their names are at the end of the files). The text is public domain; Wikisource's
 export is shared under CC BY-SA 4.0. So do the Enchiridion, Against
-Heresies, the Council of Trent, the two Catholic Encyclopedia articles, and the Works of Mencius. Seneca's Moral Letters to
+Heresies, the Council of Trent, the two Catholic Encyclopedia articles, the Works of Mencius, Chrysostom's Homilies on
+Romans, Gregory of Nyssa's On Infants' Early Deaths, and Sarah Winnemucca's Life Among the Piutes. Seneca's Moral Letters to
 Lucilius was put together here from Wikisource's pages of all 124 letters (its export tool was not open to us); the list of
 those pages and their revisions is at the end of the files, and each page's history on Wikisource names its volunteers.
 
-The Sikh, Zoroastrian, and Gnostic books, and Augustine's Anti-Pelagian Writings, are scans from the [Internet Archive](https://archive.org), of
-books printed between 1871 and 1909. If you can, [support them](https://archive.org/donate).
+The Sikh, Zoroastrian, and Gnostic books, Augustine's Anti-Pelagian Writings, the Synod of Jerusalem (1899), and the April
+1879 North American Review are scans from the [Internet Archive](https://archive.org), of books and magazines printed between
+1871 and 1909. If you can, [support them](https://archive.org/donate).
 
 ## How to add a book
 
@@ -113,6 +118,20 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 - Institutes of the Christian Religion, vol 1 and vol 2 - John Calvin, tr. John Allen - [Gutenberg vol 1](https://www.gutenberg.org/ebooks/45001), [vol 2](https://www.gutenberg.org/ebooks/64392)
 - Linked here, not copied: The Hope of Salvation for Infants Who Die Without Being Baptised - International Theological Commission (2007) - [vatican.va](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20070419_un-baptised-infants_en.html). It is not public domain, so it is not in the library.
 
+### Eastern Orthodox (books/Orthodox)
+
+Chrysostom and Gregory of Nyssa wrote in Greek, in the East, before the churches of East and West parted; both are saints
+of both. The Synod of Jerusalem is an Orthodox council of 1672.
+
+- Homilies on the Epistle to the Romans - John Chrysostom, tr. J. B. Morris, revised by W. H. Simcox (Nicene and
+  Post-Nicene Fathers, first series, vol 11) - [Wikisource](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_I/Volume_XI/On_the_Epistle_to_the_Romans).
+  Preached at Antioch. Homily X, on Romans 5:12, says what "sinners" means when Paul says Adam made many sinners.
+- On Infants' Early Deaths - Gregory of Nyssa, tr. William Moore and Henry Austin Wilson (Nicene and Post-Nicene Fathers,
+  second series, vol 5) - [Wikisource](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_V/Ascetic_and_Moral_Treatises/On_Infants%27_Early_Deaths).
+  Why babies die, and what becomes of "the innocent babe".
+- The Acts and Decrees of the Synod of Jerusalem - tr. J. N. W. B. Robertson (1899) - [Internet Archive](https://archive.org/details/actsdecreesofsyn00orth).
+  The Confession of Dositheus (1672), in eighteen decrees; Decree VI says what passes down from Adam. A scan.
+
 ### Muslim (books/Muslim)
 
 - The Koran - tr. J. M. Rodwell - [Gutenberg](https://www.gutenberg.org/ebooks/2800). Rodwell put the suras in the order he thought they were given, so his sura numbers differ from most copies.
@@ -150,6 +169,28 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 - Minor Dialogues, with On Clemency - Seneca, tr. Aubrey Stewart (1889) - [Gutenberg](https://www.gutenberg.org/ebooks/64576). Short works: On Anger, On a Happy Life, On Peace of Mind, On the Shortness of Life, and letters of comfort.
 - On Benefits - Seneca, tr. Aubrey Stewart (1887) - [Gutenberg](https://www.gutenberg.org/ebooks/3794). How to give and receive kindness well, and how to be grateful.
 
+### Dakota (books/Dakota)
+
+- The Soul of the Indian: An Interpretation - Charles A. Eastman (Ohiyesa), Santee Dakota (1911) - [Gutenberg](https://www.gutenberg.org/ebooks/340).
+  A doctor and writer on the faith he was raised in: the Great Mystery, silent worship, giving away. He writes of "the
+  Indian" in general, from his own Dakota life. Its foreword quotes the Seneca orator Red Jacket.
+- American Indian Stories - Zitkala-Sa, Yankton Dakota (1921) - [Gutenberg](https://www.gutenberg.org/ebooks/10376).
+  Her own childhood, her school days and teaching years, and stories. In the essay "The Great Spirit" she tells her own
+  faith.
+
+### Northern Paiute (books/Northern Paiute)
+
+- Life Among the Piutes: Their Wrongs and Claims - Sarah Winnemucca Hopkins, Northern Paiute (1883) - [Wikisource](https://en.wikisource.org/wiki/Life_Among_the_Piutes).
+  Called the first known autobiography by a Native American woman. Her grandfather Truckee's words and her people's
+  teachings, in her memory, and the wrongs done to them.
+
+### Nez Perce (books/Nez Perce)
+
+- An Indian's Views of Indian Affairs - Chief Joseph (Young Joseph, In-mut-too-yah-lat-lat), Nez Perce, with an
+  introduction by William H. Hare (The North American Review, April 1879) - [Internet Archive](https://archive.org/details/sim_north-american-review_1879-04_128_269).
+  His people's story in his own words, given in Washington through an interpreter. The `.pdf` is the whole April 1879
+  issue, a scan; the `.txt` is the article alone (OCR).
+
 20261204 Created in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod home).
 20261205 Updated in cooperation with Jeff, Claude Code 2.1.336, and claude-opus-5-5 (pod metatron1).
 20261206 Updated in cooperation with Jeff, Claude Code 2.1.337, and claude-opus-5-5 (pod home).
@@ -157,3 +198,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: only free or public-domai
 20261210 Updated in cooperation with Jeff, Claude Code 2.1.341, and claude-opus-5-5 (pod home2). Every book used in our comparative study; information is not property.
 20261222 Updated in cooperation with Jeff, Claude Code 2.1.353, and claude-opus-5-5 (pod home2). The Zhuangzi and Aristotle's Politics; a Greek philosophy shelf.
 20261222 Updated in cooperation with Jeff, Claude Code 2.1.353, and claude-opus-5-5 (pod home2). A Stoic shelf.
+20261223 Updated in cooperation with Jeff, Claude Code 2.1.353, and claude-opus-5-5 (pod home2). Eastern Orthodox, Dakota, Northern Paiute, and Nez Perce shelves, for Common Ground.
