@@ -190,8 +190,22 @@ class LibraryCheckTests(unittest.TestCase):
             self.assertNotIn("example.invalid", proc.stdout)
             self.assertIn("FAIL library-check: 7 missing relative link(s)", proc.stdout)
 
+    def test_wrong_upper_or_lower_case_is_missing(self):
+        with tempfile.TemporaryDirectory(prefix="libcheck-case-") as tmp:
+            write_file(os.path.join(tmp, "Books", "Real.txt"), "ok\n")
+            write_file(
+                os.path.join(tmp, "README.md"),
+                "[ok](Books/Real.txt)\n[file](Books/real.txt)\n[folder](books/Real.txt)\n[dir](Books/)\n[top](.)\n",
+            )
+            proc = self.run_script("check", tmp)
+            self.assertEqual(proc.returncode, 3, proc.stdout + proc.stderr)
+            self.assertIn("README.md:2: Books/real.txt", proc.stdout)
+            self.assertIn("README.md:3: books/Real.txt", proc.stdout)
+            self.assertIn("2 missing relative link(s)", proc.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()
 
 # 20261226 Created in cooperation with Jeff, Antigravity CLI, and Gemini (pod gemini-clio).
+# 20261226 Updated in cooperation with Jeff, Claude Code, and claude-opus-5-6 (pod linux). Upper and lower case must match, as on GitHub.

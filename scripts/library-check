@@ -251,6 +251,17 @@ def is_relative_link(target):
     return True
 
 
+def exact_case(root_abs, resolved):
+    """True when every part of the path is spelled as on disk. Windows ignores upper and lower case; GitHub does not."""
+    here = root_abs
+    rel = os.path.relpath(resolved, root_abs)
+    for part in [] if rel == "." else rel.split(os.sep):
+        if part not in os.listdir(here):
+            return False
+        here = os.path.join(here, part)
+    return True
+
+
 def target_exists(root_abs, md_abs, raw_target):
     """Check whether a relative link target exists inside root_abs."""
     path_part = raw_target.split("#", 1)[0].split("?", 1)[0]
@@ -266,7 +277,7 @@ def target_exists(root_abs, md_abs, raw_target):
         inside = False
     if not inside:
         return False
-    return os.path.exists(resolved)
+    return os.path.exists(resolved) and exact_case(root_abs, resolved)
 
 
 def main():
@@ -321,3 +332,4 @@ case "$PARAM" in
 esac
 
 # 20261226 Created in cooperation with Jeff, Antigravity CLI, and Gemini (pod gemini-clio).
+# 20261226 Updated in cooperation with Jeff, Claude Code, and claude-opus-5-6 (pod linux). Upper and lower case must match, as on GitHub.
