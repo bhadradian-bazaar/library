@@ -1,0 +1,323 @@
+#!/bin/bash
+# library-check - check relative links in the library's Markdown files without changing anything or touching the web.
+# usage: library-check [check [dir]|help]
+# example: library-check check
+# With no arguments it only prints how to use it, so running it by accident is harmless.
+# Details: README.library-check.md
+
+set -euo pipefail
+PARAM="${1:-}"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+DEFAULT_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+Usage() {
+    cat <<'USAGE'
+library-check - check relative links in the library's Markdown files
+
+Usage:
+  library-check [check|-check|--check|c] [dir]
+      Check every relative link in all .md files under [dir] (defaults to the library root).
+      Lists missing targets as: <file>:<line>: <link>
+      Changes nothing and does not touch the web.
+  library-check [help|-h|--help]
+      Show this help
+
+Exit codes:
+  0  all relative links point to existing files
+  1  wrong use (help shown)
+  2  target folder not found or Python 3 unavailable
+  3  one or more relative links point to a missing file
+USAGE
+}
+
+NativePath() {
+    if command -v cygpath >/dev/null 2>&1; then
+        cygpath -m "$1"
+    else
+        echo "$1"
+    fi
+}
+
+FindPy() {
+    local p
+    for p in python python3; do
+        if command -v "$p" >/dev/null 2>&1 &&
+            "$p" -c 'import sys; sys.exit(sys.version_info < (3, 8))' >/dev/null 2>&1; then
+            echo "$p"
+            return 0
+        fi
+    done
+    echo "library-check: Python 3.8+ not found" >&2
+    exit 2
+}
+
+CheckLinks() {
+    if [[ $# -gt 1 ]]; then
+        Usage
+        exit 1
+    fi
+    local target="${1:-$DEFAULT_ROOT}"
+    target="$(NativePath "$target")"
+    local py
+    py="$(FindPy)"
+    PYTHONIOENCODING=utf-8 "$py" -B -I -X utf8 - "$target" <<'PY'
+import os
+import re
+import sys
+from urllib.parse import unquote
+
+FENCE_OPEN_RE = re.compile(r"^\s{0,3}(`{3,}|~{3,})")
+REF_DEF_RE = re.compile(r"^\s{0,3}\[(?!\^)([^\]]+)\]:\s*(.+?)\s*$")
+SCHEME_RE = re.compile(r"^[A-Za-z][A-Za-z0-9+.-]*:")
+TRAIL_TITLE_RE = re.compile(r"""\s+(?:"[^"]*"|'[^']*')\s*$""")
+SKIP_DIRS = {".git", "__pycache__"}
+
+
+def strip_inline_code(line):
+    """Replace inline code spans with spaces so code examples are not scanned as links."""
+    out = []
+    i = 0
+    n = len(line)
+    while i < n:
+        ch = line[i]
+        if ch == "\\" and i + 1 < n:
+            out.append(ch)
+            out.append(line[i + 1])
+            i += 2
+            continue
+        if ch == "`":
+            j = i
+            while j < n and line[j] == "`":
+                j += 1
+            ticks = j - i
+            close = line.find("`" * ticks, j)
+            while close != -1:
+                after = close + ticks
+                if after < n and line[after] == "`":
+                    while after < n and line[after] == "`":
+                        after += 1
+                    close = line.find("`" * ticks, after)
+                else:
+                    break
+            if close != -1:
+                end = close + ticks
+                out.append(" " * (end - i))
+                i = end
+                continue
+            out.append(line[i:j])
+            i = j
+            continue
+        out.append(ch)
+        i += 1
+    return "".join(out)
+
+
+def parse_inline_target(line, start):
+    """Parse a Markdown inline link destination starting right after ']('. Returns (target, next_idx) or (None, start)."""
+    n = len(line)
+    i = start
+    while i < n and line[i] in " \t":
+        i += 1
+    if i >= n:
+        return None, start
+    if line[i] == "<":
+        j = i + 1
+        while j < n:
+            if line[j] == "\\" and j + 1 < n:
+                j += 2
+                continue
+            if line[j] == ">":
+                raw = line[i + 1:j]
+                k = j + 1
+                while k < n and line[k] != ")":
+                    k += 1
+                if k < n and line[k] == ")":
+                    return raw.strip(), k + 1
+                return None, start
+            j += 1
+        return None, start
+
+    depth = 0
+    in_quote = None
+    j = i
+    while j < n:
+        ch = line[j]
+        if ch == "\\" and j + 1 < n:
+            j += 2
+            continue
+        if in_quote:
+            if ch == in_quote:
+                in_quote = None
+            j += 1
+            continue
+        if ch in ('"', "'") and j > i and line[j - 1] in " \t":
+            in_quote = ch
+            j += 1
+            continue
+        if ch == "(":
+            depth += 1
+            j += 1
+            continue
+        if ch == ")":
+            if depth == 0:
+                raw = line[i:j].strip()
+                raw = TRAIL_TITLE_RE.sub("", raw).strip()
+                return raw, j + 1
+            depth -= 1
+            j += 1
+            continue
+        j += 1
+    return None, start
+
+
+def parse_ref_target(rest):
+    """Extract the destination from a Markdown reference-style link definition."""
+    rest = rest.strip()
+    if not rest:
+        return ""
+    if rest.startswith("<"):
+        j = 1
+        while j < len(rest):
+            if rest[j] == "\\" and j + 1 < len(rest):
+                j += 2
+                continue
+            if rest[j] == ">":
+                return rest[1:j].strip()
+            j += 1
+        return ""
+    return rest.split()[0]
+
+
+def extract_links_from_file(path):
+    """Yield (line_number, raw_target) for links in a Markdown file."""
+    with open(path, "r", encoding="utf-8", errors="replace") as fh:
+        lines = fh.read().splitlines()
+
+    fence_char = None
+    fence_len = 0
+
+    for lineno, line in enumerate(lines, 1):
+        if fence_char is not None:
+            close_re = re.compile(r"^\s{0,3}" + re.escape(fence_char) + "{" + str(fence_len) + r",}\s*$")
+            if close_re.match(line):
+                fence_char = None
+                fence_len = 0
+            continue
+
+        fm = FENCE_OPEN_RE.match(line)
+        if fm:
+            marker = fm.group(1)
+            fence_char = marker[0]
+            fence_len = len(marker)
+            continue
+
+        rm = REF_DEF_RE.match(line)
+        if rm:
+            target = parse_ref_target(rm.group(2))
+            if target:
+                yield lineno, target
+            continue
+
+        cleaned = strip_inline_code(line)
+        seen_open_bracket = False
+        i = 0
+        n = len(cleaned)
+        while i < n:
+            ch = cleaned[i]
+            if ch == "\\" and i + 1 < n:
+                i += 2
+                continue
+            if ch == "[":
+                seen_open_bracket = True
+                i += 1
+                continue
+            if ch == "]" and i + 1 < n and cleaned[i + 1] == "(" and seen_open_bracket:
+                target, next_i = parse_inline_target(cleaned, i + 2)
+                if target is not None:
+                    yield lineno, target
+                    i = next_i
+                    continue
+            i += 1
+
+
+def is_relative_link(target):
+    """Return True if target is a relative file link (not web, scheme, absolute, or anchor-only)."""
+    if not target:
+        return False
+    if target.startswith("#") or target.startswith("//") or target.startswith("/"):
+        return False
+    if SCHEME_RE.match(target):
+        return False
+    return True
+
+
+def target_exists(root_abs, md_abs, raw_target):
+    """Check whether a relative link target exists inside root_abs."""
+    path_part = raw_target.split("#", 1)[0].split("?", 1)[0]
+    if not path_part:
+        return True
+    decoded = unquote(path_part)
+    if decoded.startswith("/") or decoded.startswith("\\") or SCHEME_RE.match(decoded):
+        return False
+    resolved = os.path.normpath(os.path.join(os.path.dirname(md_abs), decoded))
+    try:
+        inside = os.path.commonpath([root_abs, resolved]) == root_abs
+    except ValueError:
+        inside = False
+    if not inside:
+        return False
+    return os.path.exists(resolved)
+
+
+def main():
+    root = sys.argv[1]
+    if not os.path.isdir(root):
+        print("library-check: directory not found: %s" % root, file=sys.stderr)
+        return 2
+
+    root_abs = os.path.abspath(root)
+    md_files = []
+    for dirpath, dirnames, filenames in os.walk(root_abs):
+        dirnames[:] = sorted(d for d in dirnames if d not in SKIP_DIRS)
+        for name in sorted(filenames):
+            if name.lower().endswith(".md"):
+                md_files.append(os.path.join(dirpath, name))
+
+    checked = 0
+    missing = []
+    for md_abs in md_files:
+        rel_md = os.path.relpath(md_abs, root_abs).replace("\\", "/")
+        for lineno, raw_target in extract_links_from_file(md_abs):
+            if not is_relative_link(raw_target):
+                continue
+            checked += 1
+            if not target_exists(root_abs, md_abs, raw_target):
+                missing.append((rel_md, lineno, raw_target))
+
+    if missing:
+        for rel_md, lineno, raw_target in missing:
+            print("%s:%d: %s" % (rel_md, lineno, raw_target))
+        print(
+            "FAIL library-check: %d missing relative link(s) across %d markdown file(s) (%d checked)."
+            % (len(missing), len(md_files), checked)
+        )
+        return 3
+
+    print(
+        "PASS library-check: all %d relative link(s) found across %d markdown file(s)."
+        % (checked, len(md_files))
+    )
+    return 0
+
+
+sys.exit(main())
+PY
+}
+
+case "$PARAM" in
+    check|-check|--check|c) shift; CheckLinks "$@" ;;
+    help|-h|--help)         Usage ;;
+    *)                      Usage; exit 1 ;;
+esac
+
+# 20261226 Created in cooperation with Jeff, Antigravity CLI, and Gemini (pod gemini-clio).
